@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.people {
+  box-sizing: border-box;
+  grid-template-columns: repeat(1, 200px);
+  justify-content: center;
+  align-items: center;
+  gap: 40px 30px;
+  min-width: 500px;
+  margin: 0 auto;
+  display: grid;
+}
+
+@media (width >= 750px) {
+  .people {
+    grid-template-columns: repeat(2, 200px);
+  }
+}
+
+@media (width >= 1000px) {
+  .people {
+    grid-template-columns: repeat(3, 200px);
+  }
+}
+
+@media (width >= 1500px) {
+  .people {
+    grid-template-columns: repeat(4, 200px);
+  }
+}
+
+.people__person {
+  border-radius: 10px;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  display: flex;
+}
+
+.people__person:hover {
+  background-color: #eee;
+}
+
+.people__photo-player {
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+}
+
+.people__details {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.people__name {
+  color: #2f4f4f;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.people__extra {
+  font-weight: 400px;
+  color: #000;
+  opacity: 0;
+  font-size: 18px;
+  transition: opacity 1s, transform 1s;
+  transform: translateY(5px);
+}
+
+.people__person:hover .people__extra {
+  opacity: 1;
+  transition-delay: 1s;
+  transform: translateY(0);
+}
+
+.people__rank {
+  color: #8b0000;
+  background-color: #fff;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 100%;
+  display: flex;
+  position: relative;
+  top: -125px;
+  right: -150px;
+}
+/*# sourceMappingURL=fs-nov25_css-practice_ruslan.b1276d39.css.map */
